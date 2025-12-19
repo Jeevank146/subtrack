@@ -1,16 +1,76 @@
-# React + Vite
+# SubTrack - Subscription Management Platform 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**SubTrack** is a modern, full-stack Progressive Web App (PWA) designed to help users track their recurring subscriptions, visualize monthly expenses, and manage their budget effectively. Built with a mobile-first approach, it offers a seamless experience across desktop, iOS, and Android devices.
 
-Currently, two official plugins are available:
+![SubTrack Screenshot](https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf?q=80&w=2070&auto=format&fit=crop) 
+*(Note: Replace with your actual app screenshot)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌟 Key Features
 
-## React Compiler
+*   **📊 Smart Dashboard**: Visual breakdown of total monthly/yearly costs and active subscriptions.
+*   **🔔 Subscription Management**: Easy-to-use interface to add, edit, and remove subscriptions.
+*   **🌍 Multi-Currency Support**: Track expenses in USD, EUR, GBP, INR, and more.
+*   **📱 Progressive Web App (PWA)**: Installable on iOS/Android home screens for a native app experience.
+*   **🔒 Secure Authentication**: Powered by Supabase Auth (Row Level Security ensures data privacy).
+*   **🎨 Glassmorphism UI**: A sleek, dark-mode aesthetic with interactive hover effects and smooth animations.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+**Frontend:**
+*   **React.js** (Vite) - Component-based UI architecture.
+*   **TailwindCSS** - Utility-first styling with custom glassmorphism effects.
+*   **Recharts** - Data visualization for expense analytics.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Backend & Infrastructure:**
+*   **Supabase** - PostgreSQL database, Authentication, and Real-time subscriptions.
+*   **Vercel** - CI/CD deployment and hosting.
+
+**Mobile:**
+*   **PWA** - Service Workers & Manifest for installability.
+*   **Capacitor** - Cross-platform native runtime for Android/iOS.
+
+## 🚀 Getting Started
+
+### Prerequisites
+*   Node.js (v18+)
+*   npm or yarn
+
+### Installation
+
+1.  Clone the repository:
+    ```bash
+    git clone https://github.com/Jeevank146/subtrack.git
+    ```
+2.  Install dependencies:
+    ```bash
+    cd subtrack
+    npm install
+    ```
+3.  Set up Environment Variables:
+    Create a `.env` file and add your Supabase credentials:
+    ```env
+    VITE_SUPABASE_URL=your_project_url
+    VITE_SUPABASE_ANON_KEY=your_anon_key
+    ```
+4.  Run the development server:
+    ```bash
+    npm run dev
+    ```
+
+## 📱 Mobile Build (Android)
+
+1.  Build the web assets:
+    ```bash
+    npm run build
+    ```
+2.  Sync with Capacitor:
+    ```bash
+    npx cap sync
+    ```
+3.  Open in Android Studio:
+    ```bash
+    npx cap open android
+    ```
+
+## 📄 License
+This project is licensed under the MIT License.
