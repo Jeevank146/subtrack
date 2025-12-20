@@ -15,6 +15,7 @@ export function Layout({ children, activeTab, onTabChange, onAddClick }) {
     const tabs = [
         { id: 'dashboard', icon: LayoutDashboard, label: 'Dashboard' },
         { id: 'list', icon: List, label: 'Subscriptions' },
+        { id: 'expenses', icon: Activity, label: 'Expenses' },
     ];
 
     return (
@@ -77,7 +78,7 @@ export function Layout({ children, activeTab, onTabChange, onAddClick }) {
                     className="w-full bg-gradient-to-r from-primary to-secondary p-3 rounded-xl font-bold shadow-lg hover:opacity-90 transition-opacity flex items-center justify-center gap-2"
                 >
                     <Plus className="w-5 h-5" />
-                    <span>New Sub</span>
+                    <span>{activeTab === 'expenses' ? 'New Expense' : 'New Sub'}</span>
                 </button>
             </aside>
 
