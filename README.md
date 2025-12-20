@@ -9,6 +9,7 @@
 
 *   **📊 Smart Dashboard**: Visual breakdown of total monthly/yearly costs and active subscriptions.
 *   **🔔 Subscription Management**: Easy-to-use interface to add, edit, and remove subscriptions.
+*   **💸 Daily Expenses Tracking**: Log variable costs (Coffee, Food, Travel) alongside fixed subscriptions.
 *   **🌍 Multi-Currency Support**: Track expenses in USD, EUR, GBP, INR, and more.
 *   **📱 Progressive Web App (PWA)**: Installable on iOS/Android home screens for a native app experience.
 *   **🔒 Secure Authentication**: Powered by Supabase Auth (Row Level Security ensures data privacy).
